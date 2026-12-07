@@ -8,7 +8,7 @@
 
 ## 🎮 Jouer
 
-- En ligne : `https://vbenji23.github.io/autopsie-ctf/`
+ site est en ligne sur https://vbenji23.github.io/autopsie-ctf/
 - En local : ouvre `index.html` dans un navigateur récent. Aucune installation, aucun serveur.
 
 ## 🧰 Le principe
