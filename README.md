@@ -4,7 +4,7 @@
 > Sur ton établi, deux scellés : la tour du principal suspect et le serveur de l'entreprise.
 > Démonte, inspecte, analyse : chaque pièce garde une trace.
 
-**Autopsie** est un CTF de forensic matériel jouable dans le navigateur. Tu prends tes outils, tu dévisses, tu sors les composants et tu les analyses pour retrouver **15 drapeaux** (2 850 points).
+**Autopsie** est un CTF de forensic matériel jouable dans le navigateur. Tu prends tes outils, tu dévisses, tu sors les composants et tu les analyses pour retrouver **18 drapeaux** (3 400 points).
 
 ## 🎮 Jouer
 
@@ -14,7 +14,7 @@
 ## 🧰 Le principe
 
 1. Choisis un outil dans la boîte à outils : main, loupe, lampe UV, tournevis cruciforme, Torx de sécurité, spatule, câbles série et RJ45, bracelet antistatique.
-2. Clique sur les pièces de la **tour HX-400** et du **serveur ATLAS** pour les démonter.
+2. Clique sur les pièces des trois scellés pour les démonter : la **tour HX-400**, le **serveur ATLAS** avec son onduleur, et la **sacoche** du suspect.
 3. Analyse les pièces extraites sur la **station d'analyse** : disques, barrette mémoire, carte microSD…
 4. Valide les drapeaux `AUTOPSIE{...}` dans l'onglet **Drapeaux**.
 
@@ -27,6 +27,8 @@ Le jeu suit les règles du métier : sans bracelet antistatique, pas de contact 
 | Encre UV, encodages | Console série et vitesse en bauds |
 | Façade amovible et cachettes physiques | Keylogger matériel (puce SPI, disposition QWERTY/AZERTY) |
 | SSD M.2 caché sous la carte graphique, BitLocker | Ouverture d'un disque dur : salle blanche ou rien |
+| **Sacoche** : carte SIM (PIN/PUK, SMS en PDU 7 bits) | Implant Raspberry Pi caché dans l'onduleur |
+| **Sacoche** : disque externe à chiffrement matériel | Tunnel SSH inverse (autossh) |
 | Reset CMOS du BIOS | LED et code Morse |
 | Analyse de RAM, chaînes UTF-16 | Shell Linux, journaux `auth.log` |
 | Cachette physique | Persistance par cron |
