@@ -4,7 +4,7 @@
 > Sur ton établi, deux scellés : la tour du principal suspect et le serveur de l'entreprise.
 > Démonte, inspecte, analyse : chaque pièce garde une trace.
 
-**Autopsie** est un CTF de forensic matériel jouable dans le navigateur. Tu prends tes outils, tu dévisses, tu sors les composants et tu les analyses pour retrouver **12 drapeaux** (2 300 points).
+**Autopsie** est un CTF de forensic matériel jouable dans le navigateur. Tu prends tes outils, tu dévisses, tu sors les composants et tu les analyses pour retrouver **15 drapeaux** (2 850 points).
 
 ## 🎮 Jouer
 
@@ -25,6 +25,8 @@ Le jeu suit les règles du métier : sans bracelet antistatique, pas de contact 
 | Tour HX-400 | Serveur ATLAS |
 |---|---|
 | Encre UV, encodages | Console série et vitesse en bauds |
+| Façade amovible et cachettes physiques | Keylogger matériel (puce SPI, disposition QWERTY/AZERTY) |
+| SSD M.2 caché sous la carte graphique, BitLocker | Ouverture d'un disque dur : salle blanche ou rien |
 | Reset CMOS du BIOS | LED et code Morse |
 | Analyse de RAM, chaînes UTF-16 | Shell Linux, journaux `auth.log` |
 | Cachette physique | Persistance par cron |
