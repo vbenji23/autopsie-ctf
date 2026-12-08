@@ -4,7 +4,7 @@
 > Sur ton établi, deux scellés : la tour du principal suspect et le serveur de l'entreprise.
 > Démonte, inspecte, analyse : chaque pièce garde une trace.
 
-**Autopsie** est un CTF de forensic matériel jouable dans le navigateur. Tu prends tes outils, tu dévisses, tu sors les composants et tu les analyses pour retrouver **22 drapeaux** (4 200 points).
+**Autopsie** est un CTF de forensic matériel jouable dans le navigateur. Tu prends tes outils, tu dévisses, tu sors les composants et tu les analyses pour retrouver **26 drapeaux** (5 050 points).
 
 ## 🎮 Jouer
 
@@ -14,7 +14,7 @@
 ## 🧰 Le principe
 
 1. Choisis un outil dans la boîte à outils : main, loupe, lampe UV, tournevis cruciforme, Torx de sécurité, spatule, câbles série et RJ45, bracelet antistatique.
-2. Clique sur les pièces des trois scellés pour les démonter : la **tour HX-400**, le **serveur ATLAS** avec son onduleur, la **sacoche** du suspect et la **salle serveur** de l'entreprise.
+2. Clique sur les pièces des trois scellés pour les démonter : la **tour HX-400**, le **serveur ATLAS** avec son onduleur, la **sacoche** du suspect, la **salle serveur** de l'entreprise et la **voiture** utilisée la nuit des faits.
 3. Analyse les pièces extraites sur la **station d'analyse** : disques, barrette mémoire, carte microSD…
 4. Valide les drapeaux `AUTOPSIE{...}` dans l'onglet **Drapeaux**.
 
@@ -32,6 +32,8 @@ Le jeu suit les règles du métier : sans bracelet antistatique, pas de contact 
 | **Salle serveur** : badge RFID cloné (T5577, EM4100, hex → décimal) | **Salle serveur** : contrôleur d'accès et capteur d'arrachement |
 | **Salle serveur** : DVR, clip effacé, entier little-endian | **Salle serveur** : switch Cisco, port mirroring (SPAN), Vigenère |
 | **Salle serveur** : disque d'imprimante, travaux PJL | |
+| **Véhicule** : dashcam, journal GPS NMEA 0183 et sommes de contrôle | **Véhicule** : prise OBD-II, bus CAN, ISO-TP et numéro VIN |
+| **Véhicule** : autoradio, Bluetooth, horodatages Unix et fuseaux horaires | **Véhicule** : fichier « chiffré » par XOR sur un octet, attaque par texte connu |
 | Reset CMOS du BIOS | LED et code Morse |
 | Analyse de RAM, chaînes UTF-16 | Shell Linux, journaux `auth.log` |
 | Cachette physique | Persistance par cron |
